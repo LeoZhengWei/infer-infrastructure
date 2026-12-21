@@ -1,6 +1,0 @@
-__pycache__/
-*.pyc
-testdata/
-weights/*.bin
-onnx/*.onnx
-onnx/*.pack
